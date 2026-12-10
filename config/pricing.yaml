@@ -1,0 +1,27 @@
+# USD list prices used ONLY to estimate cost per minute. They are not live prices:
+# check each provider's pricing page and edit these before relying on the number.
+
+twilio:
+  inbound_per_min: 0.0085        # US local number, inbound
+  media_streams_per_min: 0.0040
+
+stt:
+  deepgram:
+    per_min: 0.0077              # nova-3 streaming, pay as you go
+
+tts:
+  elevenlabs:
+    per_1k_chars: 0.050          # flash model; varies a lot by plan
+  openai:
+    per_1k_chars: 0.015          # tts-1
+
+llm:                             # gpt-4o-mini
+  input_per_1m_tokens: 0.15
+  output_per_1m_tokens: 0.60
+
+# How a typical minute of conversation is assumed to look
+assumptions:
+  tts_chars_per_min: 450         # agent talks about half the time
+  llm_requests_per_min: 7
+  input_tokens_per_request: 1500 # prompt, tool definitions and history
+  output_tokens_per_request: 60

@@ -1,0 +1,37 @@
+name: Maple Street Barbers
+timezone: Europe/London
+address: 12 Maple Street, Bristol
+greeting: "Thanks for calling Maple Street Barbers. How can I help?"
+tone: Warm, brief and plain-spoken. One or two short sentences per reply.
+# Calls are transferred here. Replace with a real number in E.164 format.
+handoff_phone: "+440000000000"
+
+# [open, close] in local time, or null when closed
+hours:
+  mon: ["09:00", "17:00"]
+  tue: ["09:00", "17:00"]
+  wed: ["09:00", "17:00"]
+  thu: ["09:00", "19:00"]
+  fri: ["09:00", "17:00"]
+  sat: ["10:00", "14:00"]
+  sun: null
+closed_dates: ["2027-12-25", "2027-12-26"]
+
+slot_minutes: 30
+capacity: 1               # how many appointments can run at the same time
+booking_horizon_days: 60
+
+services:
+  - {id: haircut, name: Haircut, duration_minutes: 30, price: "£18"}
+  - {id: beard-trim, name: Beard trim, duration_minutes: 30, price: "£12"}
+  - {id: cut-and-colour, name: Cut and colour, duration_minutes: 90, price: "£55"}
+
+faqs:
+  - q: Is there parking?
+    a: There is free street parking after 6pm and a pay car park two minutes away.
+  - q: Do you take walk-ins?
+    a: Yes, when a barber is free, but booking guarantees your slot.
+  - q: How do I pay?
+    a: We take cards and cash.
+  - q: What is the cancellation policy?
+    a: Please give us at least four hours' notice.

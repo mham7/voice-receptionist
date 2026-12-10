@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.egg-info/
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.db
+node_modules/
+dashboard/dist/
+evals/last_run.json
+.claude/
+.playwright-mcp/
